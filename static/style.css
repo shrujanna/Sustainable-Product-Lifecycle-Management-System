@@ -1,0 +1,49 @@
+body { font-family: Arial, Helvetica, sans-serif; background:#f7f9fb; color:#222; margin: 12px; }
+header h1 { margin: 0; font-size: 20px; }
+nav { margin: 8px 0; }
+nav a { margin-right: 12px; color:#1f6feb; text-decoration:none; }
+.card { background: #fff; padding: 14px; margin: 12px 0; border-radius:8px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.kpi-row { display:flex; gap:12px; flex-wrap:wrap; }
+.kpi-card { background:#fff; padding:12px; border-radius:8px; width:calc(16% - 10px); min-width:140px; text-align:center; box-shadow:0 1px 2px rgba(0,0,0,0.05); }
+.kpi-card h3 { margin:0; font-size:13px; color:#555; }
+.kpi-card p { font-size:20px; margin:6px 0 0; font-weight:600; }
+
+.dashboard-charts { display:flex; gap:12px; align-items:flex-start; margin-top:10px; }
+.big-score { font-size:34px; font-weight:700; margin:6px 0; }
+table { width:100%; border-collapse:collapse; margin-top:8px; }
+th, td { padding:8px; border:1px solid #eee; text-align:left; }
+.status { padding:4px 8px; border-radius:4px; color:#fff; font-weight:600; font-size:12px; }
+.status.sold { background:#3498db; }
+.status.repair { background:#f1c40f; }
+.status.recycled { background:#2ecc71; }
+.status.disposed { background:#34495e; }
+.status.noevents { background:#95a5a6; color:#fff; }
+
+.event-buttons { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+.btn { padding:8px 10px; border-radius:6px; border:none; cursor:pointer; color:#fff; }
+.btn-grey { background:#7f8c8d; }
+.btn-blue { background:#3498db; }
+.btn-yellow { background:#f1c40f; color:#222; }
+.btn-green { background:#2ecc71; }
+.btn-red-outline { background:transparent; color:#e74c3c; border:2px solid #e74c3c; }
+.btn-black { background:#34495e; }
+
+.timeline-vert { border-left:2px solid #e0e0e0; padding-left:18px; margin-top:10px; }
+.t-item { display:flex; gap:10px; margin:14px 0; align-items:flex-start; }
+.t-dot { width:10px; height:10px; border-radius:50%; background:#3498db; margin-top:6px; }
+.t-content { background:#f8f9fb; padding:8px 12px; border-radius:6px; box-shadow:0 1px 1px rgba(0,0,0,0.02); }
+
+.flex-row { display:flex; gap:12px; align-items:flex-start; }
+.haz { color:#c0392b; font-weight:700; }
+
+.tabs .tab-controls { display:flex; gap:8px; margin-bottom:12px; }
+.tabs .tab-controls button { padding:8px 12px; border-radius:6px; border:1px solid #ddd; background:#fff; cursor:pointer; }
+
+.flash-container { margin:8px 0; }
+.flash { padding:10px; border-radius:6px; margin-bottom:6px; }
+.flash.success { background:#e6ffed; border-left:6px solid #2ecc71; }
+.flash.error { background:#fff0f0; border-left:6px solid #e74c3c; }
+
+@media (max-width:900px) {
+  .kpi-card { width:48%; }
+}

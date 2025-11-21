@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card">
+  <h2>Manage Components</h2>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for c in components %}
+      <tr>
+        <td>{{ c.ComponentID }}</td>
+        <td>{{ c.ComponentName }}</td>
+        <td>
+          <form action="{{ url_for('delete_component', comp_id=c.ComponentID) }}" method="POST" style="display:inline;">
+            <button type="submit" class="btn-danger" onclick="return confirm('Are you sure? This will delete all sourcing, BOM, and composition data linked to this component.');">
+              Delete
+            </button>
+          </form>
+        </td>
+      </tr>
+      {% else %}
+      <tr>
+        <td colspan="3">No components found.</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .btn-danger {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .btn-danger:hover {
+    background-color: #c82333;
+  }
+</style>
+{% endblock %}
