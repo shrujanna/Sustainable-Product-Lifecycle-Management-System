@@ -104,7 +104,7 @@ This project utilizes advanced DBMS features to ensure data integrity and automa
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/spurthiraghothama/Sustainable-Product-Lifecycle-Management-System.git
+    git clone https://github.com/shrujanna/Sustainable-Product-Lifecycle-Management-System.git
     ```
 
 2.  **Database Setup**
